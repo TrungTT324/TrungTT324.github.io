@@ -1,17 +1,9 @@
-# TrungTT324.github.io
+# Todo App
 
-Kho chứa mã nguồn trang web cá nhân / GitHub Pages của **TrungTT324**.
+Ứng dụng quản lý công việc (Todo App) được xây dựng bằng HTML5, CSS3 và JavaScript thuần, hỗ trợ lưu trữ trực tiếp trên trình duyệt (`localStorage`).
 
-## 📁 Cấu trúc dự án
-
-- `index.html`: Tệp giao diện trang web chính (HTML/CSS/JS).
-- `app.json`: Tệp cấu hình ứng dụng và siêu dữ liệu của dự án.
-
-## 🖼️ Hình ảnh minh họa
-
-Dưới đây là huy hiệu/hình ảnh minh họa cho dự án:
-
-![GitHub Pages Status](https://img.shields.io/badge/GitHub%20Pages-Active-brightgreen?style=for-the-badge&logo=github)
-
-## 🚀 Truy cập trang web
-Trang web được xuất bản công khai qua GitHub Pages tại: [https://trungtt324.github.io/](https://trungtt324.github.io/)
+## Tính năng
+- Thêm công việc mới.
+- Đánh dấu hoàn thành / chưa hoàn thành công việc.
+- Xóa công việc khỏi danh sách.
+- Giao diện trực quan, responsive.
